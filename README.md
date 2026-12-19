@@ -12,7 +12,7 @@ with a **Light** mode and a **VS Code Dark+** mode.
 - **Light** and **Dark (VS Code Dark+)** themes — switch with the ☀/🌙 toolbar button or *View → Theme*
 - Tabs, Find / Replace / Find all, auto-indent, Tab = 4 spaces, zoom
 - Projects: open a folder, or open a Code::Blocks `.cbp` file (source list is read from it)
-- **Build & Run** with `g++` / `gcc` (C/C++) or `rustc` (Rust); Debug / Release targets
+- **Build & Run** with `g++` / `gcc` (C/C++) or `rustc` (Rust); Debug / Release targets, C++ standard selectable (default: latest, C++23)
 - Build log + clickable *Build messages* (jump to the error line)
 - Program runs in a real console window so `cin` works (good for online-judge practice)
 - C++ competitive-programming template under *File → New*

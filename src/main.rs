@@ -357,7 +357,7 @@ impl App {
             slot: Arc::new(Mutex::new(None)),
             busy: false,
             release: get("release").as_deref() == Some("1"),
-            std: get("std").unwrap_or_else(|| "c++17".into()),
+            std: get("std").unwrap_or_else(|| "c++23".into()),
             extra_flags: get("extra").unwrap_or_default(),
             cxx: get("cxx").unwrap_or_else(|| "g++".into()),
             cc: get("cc").unwrap_or_else(|| "gcc".into()),
