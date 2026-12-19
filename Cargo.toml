@@ -1,0 +1,20 @@
+[package]
+name = "rustblocks"
+version = "0.1.0"
+edition = "2021"
+description = "A lightweight Code::Blocks-style IDE written in Rust (egui) with Light and VS Code Dark themes"
+license = "MIT"
+repository = "https://github.com/H1ck3rL0rd/Rust-Blocks"
+readme = "README.md"
+keywords = ["ide", "editor", "egui", "cpp", "code-blocks"]
+categories = ["development-tools", "gui"]
+
+[dependencies]
+eframe = { version = "0.29", features = ["persistence"] }
+rfd = "0.15"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true

@@ -1,0 +1,8 @@
+/target
+/bin
+/obj
+*.exe
+*.log
+.DS_Store
+.vscode/
+.idea/
